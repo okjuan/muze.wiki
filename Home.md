@@ -4,3 +4,4 @@ While this app is under development, I'll mostly be using this wiki is documenta
 
 * [Dialogflow Integration](https://github.com/okjuan/muze/wiki/Dialogflow-Integration)
 * [Deploying with Heroku](https://github.com/okjuan/muze/wiki/Deploying-with-Heroku)
+* [Known Issues -- Trouble Shooting Help](https://github.com/okjuan/muze/wiki/Known-Issues-(Bug-Book))
