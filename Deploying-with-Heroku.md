@@ -1,6 +1,6 @@
 ### Prerequisites
 * The `Procfile` in the repo is important: it tells Heroku how to start the app.
-* Environment variables need to be set
+* Environment variables need to be set on the remote server (see [Heroku docs](https://devcenter.heroku.com/articles/config-vars))
 
 ### How to Deploy
 Deploy the master branch (or would this do the current branch?):
