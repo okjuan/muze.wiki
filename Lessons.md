@@ -1,0 +1,2 @@
+* Things will change. You will stop wanting to use a certain package or framework. Isolate its use so it's easy to replace later on.
+* Really think about the problem you're trying to solve. Do you really need a Natural Language interface? Does it really make the task easier? What _is_ the actual task you're trying to help a user accomplish?
