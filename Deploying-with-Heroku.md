@@ -18,6 +18,11 @@ Deploy a specific branch:
 $ git push staging specific_branch_name:master
 ```
 
+### Logs
+```
+$ heroku logs --tail
+```
+
 ### Notes
 * Heroku app name: `muze-player` (see on CLI with `heroku apps`)
 * Heroku remote git repos: (you can have [multiple heroku remotes](https://devcenter.heroku.com/articles/git) e.g. `dev`, `prod`, etc.)
