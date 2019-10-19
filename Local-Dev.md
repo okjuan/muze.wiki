@@ -1,7 +1,7 @@
 Running all tests:  
 `python run_tests.py`
 
-Running a test suite/class: 
+Running a test suite/class:  
 `python run_tests.py TestServer`
 
 Running a single test:  
