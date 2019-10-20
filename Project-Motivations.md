@@ -9,3 +9,4 @@ In the early stages, the discovery process consists of calibrating song attribut
 - What song(s) is **sampled** by the current song
 - What song(s) also **feature musicians** (e.g. the same saxophone player)
 - What song(s) have the same **producer**
+- and much more
