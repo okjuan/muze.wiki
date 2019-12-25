@@ -16,3 +16,5 @@ Running a single test:
 
 ### Relying on Tunnel Forwarding
 Serveo was great for local testing but unfortunately it has been down for several months in 2019. What's worse, `ngrok`'s free plan is not really a good alternative because the domain changes every time: this implies manual copy + pasting (instead of running a single, automated script) *and* manually whitelisting the new, randomly-generated domain on the Spotify developer console.
+
+So I have to find an alternative for local development that allowed for quick testing.
