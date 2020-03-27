@@ -1,7 +1,8 @@
 ### Muze Player is an interactive interface for discovering music.
 
 If the app had a tagline, it would be something like:
-> Build a playlist the slow way, quickly.
+> Discover music the slow way, quickly.
+Ok, maybe that needs some work.
 
 There are a [ton of tools](https://www.reddit.com/r/spotify/wiki/apps) based on Spotify alone for creating curated playlists -- and a lot of them are really useful. However, in all these tools, the playlist is created first, and afterwards you discover music **passively** by listening to it. Muze Player makes the discovery process **interactive** by allowing you to listen to a song one-by-one, steer the recommendations actively, and (hopefully in the near future) add songs to playlists as you go.
 
