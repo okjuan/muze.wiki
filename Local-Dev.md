@@ -1,3 +1,12 @@
+### Testing Locally
+I depended on Serveo.Net for local testing. I wrote a script that would deploy my app locally using serveo to create a public domain that would tunnel to my localhost. It was snappy. It was nice. But, unfortunately, those days are gone. (At least for now.) Serveo shut down because of security issues (oops!).
+
+So I have to find a work around. The best I have is getting a bearer token manually by putting this in the browser:
+```
+https://accounts.spotify.com/authorize?client_id=duhyourspotifyclientid&redirect_uri=https%3A%2F%2Flocalhost%3A5000&scope=streaming%2Cuser-read-playback-state%2Cuser-read-email%2Cuser-read-private&response_type=token
+```
+This should also be easy to scriptify with curl.
+
 ### Spotify Redirect Fails
 If error says:
 > INVALID_CLIENT: Invalid redirect URI
