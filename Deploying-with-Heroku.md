@@ -8,7 +8,7 @@ Deploy the master branch (or would this do the current branch?):
 $ git push staging master
 ```
 
-Or if you've rebases and `staging master` has diverged from your local `master`:
+Or if you've rebased and `staging master` has diverged from your local `master`:
 ```
 $ git push --force-with-lease staging master
 ```
