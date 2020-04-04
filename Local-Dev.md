@@ -3,7 +3,7 @@ I depended on Serveo.Net for local testing. I wrote a script that would deploy m
 
 So I have to find a work around. The best I have is getting a bearer token manually by putting this in the browser:
 ```
-https://accounts.spotify.com/authorize?client_id=duhyourspotifyclientid&redirect_uri=https%3A%2F%2Flocalhost%3A5000&scope=streaming%2Cuser-read-playback-state%2Cuser-read-email%2Cuser-read-private&response_type=token
+https://accounts.spotify.com/authorize?client_id=duhyourspotifyclientid&redirect_uri=https%3A%2F%2Flocalhost%3A5000&scope=streaming%2Cuser-read-playback-state%2Cuser-read-email%2Cuser-read-private%2Cplaylist-modify-public&response_type=token
 ```
 This should also be easy to scriptify with curl.
 
